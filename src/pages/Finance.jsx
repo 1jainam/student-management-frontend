@@ -3,8 +3,8 @@ import { toast } from 'react-toastify'
 import { Plus, DollarSign, TrendingUp, AlertCircle } from 'react-feather'
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 
 const MOCK_TX = [
   { id: 1, student: 'Riya Shah', type: 'Fee Payment', amount: 45000, date: '2024-06-10', status: 'Paid', method: 'Online' },

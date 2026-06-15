@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { ToastContainer } from 'react-toastify'
-import Layout from './components/Layout'
+import Layout from './Components/Layout'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
 import Admissions from './pages/Admissions'

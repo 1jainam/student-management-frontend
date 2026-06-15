@@ -1,5 +1,5 @@
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 import { BarChart2 } from 'react-feather'
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Legend } from 'recharts'
 

@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, Book, Users, Calendar } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 
 const MOCK_COURSES = [
   { id: 1, name: 'B.Tech Computer Science', code: 'BTCS', duration: '4 Years', seats: 60, enrolled: 54, faculty: 'Dr. Mehta' },

@@ -1,5 +1,5 @@
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 import { RotateCcw } from 'react-feather'
 
 export default function RPL() {

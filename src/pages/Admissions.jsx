@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, Search } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 
 const MOCK = [

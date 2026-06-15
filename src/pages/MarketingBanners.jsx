@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, Image } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 const MOCK = [
   { id: 1, title: 'Admission Open 2024', placement: 'Home Page Hero', status: 'Active', start_date: '2024-05-01', end_date: '2024-07-31' },

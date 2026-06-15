@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { CheckSquare, Check, X } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 
 const MOCK = [
   { id: 1, type: 'Leave Application', requester: 'Riya Shah', department: 'B.Tech CSE', date: '2024-06-10', status: 'Pending', details: 'Medical leave for 3 days' },

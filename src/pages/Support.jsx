@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, HelpCircle } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
-import StatCard from '../components/StatCard'
+import PageHeader from '../Components/PageHeader'
+import StatCard from '../Components/StatCard'
 
 const MOCK = [
   { id: 1, title: 'Fee receipt not received', student: 'Riya Shah', category: 'Finance', priority: 'High', status: 'Open', created_at: '2024-06-10' },

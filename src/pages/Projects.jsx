@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, FolderPlus } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 const MOCK = [
   { id: 1, title: 'Student Portal Redesign', department: 'IT', lead: 'Dr. Mehta', deadline: '2024-07-30', progress: 65, status: 'Active', members: 5 },

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Plus, Briefcase } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 const MOCK = [
   { id: 1, name: 'Infosys Ltd.', sector: 'IT', contact: 'hr@infosys.com', placements: 24, visits: 3, status: 'Active' },

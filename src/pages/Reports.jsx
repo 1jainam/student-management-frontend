@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { FileText, Download } from 'react-feather'
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Legend } from 'recharts'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 const ENROLLMENT_DATA = [
   { course: 'B.Tech', students: 54 }, { course: 'MBA', students: 38 },

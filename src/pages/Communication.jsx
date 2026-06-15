@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { toast } from 'react-toastify'
 import { Send, MessageCircle } from 'react-feather'
 import api from '../api'
-import PageHeader from '../components/PageHeader'
+import PageHeader from '../Components/PageHeader'
 
 const MOCK_MSGS = [
   { id: 1, to: 'All Students', subject: 'Exam Schedule Released', body: 'Please check the updated exam schedule on the portal.', type: 'Notice', sent_at: '2024-06-10', status: 'Sent' },
